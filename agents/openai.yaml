@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "ZoomifyFacts"
+  short_description: "Create tightly paced Hindi and Hinglish explainer videos"
+  default_prompt: "Use $zoomifyfacts to plan and build this vertical explainer video."

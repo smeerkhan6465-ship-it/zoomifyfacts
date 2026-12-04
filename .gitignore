@@ -1,0 +1,6 @@
+out/
+.parts_*/
+__pycache__/
+*.pyc
+.DS_Store
+*_mix.wav
